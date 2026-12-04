@@ -1,6 +1,6 @@
 # Penates apps
 
-The shared catalog of app presets for [Penates](https://github.com/Natetronn/penates), which turns
+The shared catalog of app presets for [Penates](https://github.com/natetronn/penates), which turns
 websites into desktop apps. A preset holds the small fixes a site needs to work well as an app, such as
 which sign-in pages should stay inside the window.
 
